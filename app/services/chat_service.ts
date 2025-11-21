@@ -37,6 +37,7 @@ export default class ChatService {
   //   return response.text || ''
   // }
 
+  //chatUsingPaidLLM
   public async chatUsingPaidLLM(userPrompt: string): Promise<string> {
     const prompt = ChatPromptTemplate.fromMessages([
       ['system', 'You are a helpful assistant. Help the user with their queries'],
